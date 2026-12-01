@@ -2,7 +2,7 @@ import streamlit as st
 import joblib, pandas as pd
 
 st.set_page_config(page_title='Diabetes Risk Prediction', page_icon='🩺', layout='wide')
-bundle = joblib.load('diabetes_risk_model.joblib')
+bundle = joblib.load('diabetes_risk_model.pkl')
 model, threshold, features = bundle['model'], float(bundle['threshold']), bundle['features']
 labels = {'preg':'Pregnancies','plas':'Glucose','pres':'Blood pressure','skin':'Skin thickness','insu':'Insulin','mass':'BMI','pedi':'Diabetes pedigree function','age':'Age'}
 st.title('Diabetes Risk Prediction')
